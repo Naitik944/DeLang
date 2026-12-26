@@ -1,0 +1,9 @@
+[package]
+name = "delang"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Command-line interface for the DeLang programming language"
+
+[dependencies]
+delang-compiler = { path = "../delang-compiler" }
